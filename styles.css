@@ -227,6 +227,15 @@ body {
   border-radius: 14px;
 }
 
+.nav-btn { position: relative; }
+.nav-btn[data-besucherchat-zahl]::after {
+  content: attr(data-besucherchat-zahl);
+  position: absolute; top: 4px; right: 6px;
+  min-width: 18px; height: 18px; padding: 0 4px;
+  border-radius: 9px; background: #e5484d; color: #fff;
+  font-size: 11px; line-height: 18px; text-align: center;
+}
+
 .nav-icon {
   width: 25px;
   height: 25px;
